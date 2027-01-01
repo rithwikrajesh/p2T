@@ -41,3 +41,5 @@ def bot_ui(index):
     ans = Matrix([[1 if i == digit[0] else 0 for i in range(10)]])
 
     return dat, ans
+
+
